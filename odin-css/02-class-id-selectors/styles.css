@@ -1,0 +1,19 @@
+.odd {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: lightpink;
+}
+
+#even1 {
+    font-size: 36px;
+    color: blue;
+}
+
+.odd.extra {
+    font-size: 24px;
+}
+
+#even2 {
+    background-color: lightgreen;
+    font-size: 24px;
+    font-weight: bold;
+}
