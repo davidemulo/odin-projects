@@ -1,0 +1,37 @@
+body {
+  background: gray;
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+
+.card {
+  width: 400px;
+  background: white;
+  margin: 16px auto;
+  padding: 10px;
+}
+
+h1 {
+  font-size: 16px;
+  font-weight: bold;
+  padding: 10px;
+}
+
+.title,
+.content,
+.button-container {
+  background: dodgerblue;
+  margin-top: 10px;
+  padding: 10px;
+}
+
+.button-container {
+  text-align: center;
+}
+
+button {
+  background: white;
+  padding: 4px 12px;
+  display: block;
+  margin: 0 auto;
+ }
