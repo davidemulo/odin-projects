@@ -7,10 +7,9 @@ body {
     font-family: Roboto, sans-serif;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
 }
 
-.header {
+.header, .footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -42,6 +41,7 @@ ul a {
 .content {
   display: flex;
   flex-direction: column;
+  flex: 1;
   align-items: center;
   justify-content: center;
   gap: 16px;
@@ -49,13 +49,7 @@ ul a {
 }
 
 .footer {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 16px 24px;
-  color: rgb(83, 82, 82);
   background: #eee;
-  font-size: 14px;
 }
 
 
